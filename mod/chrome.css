@@ -7,20 +7,20 @@
 :root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-palette="v1"]) { --zpac-a:#ffaece;--zpac-b:#ffac70; }
 @media (-moz-pref("mod.zpac.palette", "v2")) { :root { --zpac-a:#82ffcd;--zpac-b:#57aaff; } }
 :root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-palette="v2"]) { --zpac-a:#82ffcd;--zpac-b:#57aaff; }
-:root { --zpac-side:.55; }
-@media (-moz-pref("mod.zpac.side", "v0")) { :root { --zpac-side:.55; } }
-:root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-side="v0"]) { --zpac-side:.55; }
-@media (-moz-pref("mod.zpac.side", "v1")) { :root { --zpac-side:.18; } }
-:root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-side="v1"]) { --zpac-side:.18; }
-@media (-moz-pref("mod.zpac.side", "v2")) { :root { --zpac-side:.83; } }
-:root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-side="v2"]) { --zpac-side:.83; }
+:root { --zpac-side:.84; }
+@media (-moz-pref("mod.zpac.side", "v0")) { :root { --zpac-side:.84; } }
+:root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-side="v0"]) { --zpac-side:.84; }
+@media (-moz-pref("mod.zpac.side", "v1")) { :root { --zpac-side:.67; } }
+:root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-side="v1"]) { --zpac-side:.67; }
+@media (-moz-pref("mod.zpac.side", "v2")) { :root { --zpac-side:.94; } }
+:root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-side="v2"]) { --zpac-side:.94; }
 @media (-moz-pref("mod.zpac.side", "v3")) { :root { --zpac-side:1; } }
 :root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-side="v3"]) { --zpac-side:1; }
-:root { --zpac-top:.78; }
-@media (-moz-pref("mod.zpac.top", "v0")) { :root { --zpac-top:.78; } }
-:root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-top="v0"]) { --zpac-top:.78; }
-@media (-moz-pref("mod.zpac.top", "v1")) { :root { --zpac-top:.27; } }
-:root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-top="v1"]) { --zpac-top:.27; }
+:root { --zpac-top:.89; }
+@media (-moz-pref("mod.zpac.top", "v0")) { :root { --zpac-top:.89; } }
+:root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-top="v0"]) { --zpac-top:.89; }
+@media (-moz-pref("mod.zpac.top", "v1")) { :root { --zpac-top:.70; } }
+:root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-top="v1"]) { --zpac-top:.70; }
 @media (-moz-pref("mod.zpac.top", "v2")) { :root { --zpac-top:1; } }
 :root:has(#theme-Zen-Pixel-Atmosphere-Cosmos[mod-zpac-top="v2"]) { --zpac-top:1; }
 :root { --zpac-edge:3px; }

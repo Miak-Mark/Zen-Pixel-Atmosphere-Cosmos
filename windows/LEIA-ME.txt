@@ -1,4 +1,4 @@
-﻿ZEN PIXEL ATMOSPHERE COSMOS 0.1.4 • Windows 10 e 11
+﻿ZEN PIXEL ATMOSPHERE COSMOS 0.1.5 • Windows 10 e 11
 Edição local beta. Usa o Windows PowerShell 5.1 e o .NET Framework, sem Python.
 
 1. Extraia o ZIP inteiro. Mantenha Instalar-Cosmos.cmd e a pasta mod juntos.

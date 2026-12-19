@@ -4,7 +4,7 @@
 
 *Bring a nebula to your browser bars without changing your pages.*
 
-![Version | 0.1.4](https://img.shields.io/badge/Version-0.1.4-8b92c8) ![Status | Beta](https://img.shields.io/badge/Status-Beta-795bb3) ![Target | Linux and Windows](https://img.shields.io/badge/Target-Linux%20%7C%20Windows-4c9a83)
+![Version | 0.1.5](https://img.shields.io/badge/Version-0.1.5-8b92c8) ![Status | Beta](https://img.shields.io/badge/Status-Beta-795bb3) ![Target | Linux and Windows](https://img.shields.io/badge/Target-Linux%20%7C%20Windows-4c9a83)
 
 **English** · [Português (Brasil)](README.pt-BR.md)
 
@@ -47,7 +47,9 @@ The texture is embedded in the stylesheet. The theme makes no external image req
 
 ### 1. Download and Find Your Profile
 
-[Linux ZIP](downloads/v0.1.4/Zen-Pixel-Atmosphere-Cosmos-0.1.4-Linux.zip) · [Windows ZIP](downloads/v0.1.4/Zen-Pixel-Atmosphere-Cosmos-0.1.4-Windows.zip) · [SHA-256](downloads/v0.1.4/SHA256SUMS.txt)
+[Linux ZIP](downloads/v0.1.5/Zen-Pixel-Atmosphere-Cosmos-0.1.5-Linux.zip) · [Windows ZIP](downloads/v0.1.5/Zen-Pixel-Atmosphere-Cosmos-0.1.5-Windows.zip) · [SHA-256](downloads/v0.1.5/SHA256SUMS.txt)
+
+[Previous version: 0.1.4](downloads/v0.1.4/)
 
 Extract the entire ZIP. In Zen, open `about:support`, locate **Profile Folder**, and copy the path to the folder containing `prefs.js`. Close all instances of Zen before proceeding.
 
@@ -113,7 +115,7 @@ Backups remain in the profile. Do not delete the entire `chrome` folder.
 ├── README.pt-BR.md
 ├── CHANGELOG.md
 ├── LICENSE.txt
-├── downloads/v0.1.4/    # Linux/Windows packages and checksums
+├── downloads/v0.1.5/    # Linux/Windows packages and checksums
 ├── linux/              # manage.py
 ├── windows/            # Instalar-Cosmos.cmd
 └── mod/                # Shared CSS, preferences and metadata
