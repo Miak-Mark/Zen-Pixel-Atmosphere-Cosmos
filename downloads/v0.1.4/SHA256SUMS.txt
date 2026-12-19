@@ -1,0 +1,2 @@
+ec00e82c86bba0b65747d81dcc3a52a2d9ffbc5abeaab36b706369957acd8306  Zen-Pixel-Atmosphere-Cosmos-0.1.4-Linux.zip
+7f370fd614bcccfa66b4416f361808375ecb754a4350cbcae372f7f445727aac  Zen-Pixel-Atmosphere-Cosmos-0.1.4-Windows.zip

@@ -1,0 +1,86 @@
+[
+  {
+    "property": "mod.zpac.palette",
+    "label": "Paleta",
+    "type": "dropdown",
+    "defaultValue": "v0",
+    "options": [
+      {
+        "label": "Aurora",
+        "value": "v0"
+      },
+      {
+        "label": "Pulsar",
+        "value": "v1"
+      },
+      {
+        "label": "Órion",
+        "value": "v2"
+      }
+    ]
+  },
+  {
+    "property": "mod.zpac.side",
+    "label": "Nebulosa lateral",
+    "type": "dropdown",
+    "defaultValue": "v0",
+    "options": [
+      {
+        "label": "Média",
+        "value": "v0"
+      },
+      {
+        "label": "Intensa",
+        "value": "v1"
+      },
+      {
+        "label": "Suave",
+        "value": "v2"
+      },
+      {
+        "label": "Desligada",
+        "value": "v3"
+      }
+    ]
+  },
+  {
+    "property": "mod.zpac.top",
+    "label": "Nebulosa superior",
+    "type": "dropdown",
+    "defaultValue": "v0",
+    "options": [
+      {
+        "label": "Suave",
+        "value": "v0"
+      },
+      {
+        "label": "Intensa",
+        "value": "v1"
+      },
+      {
+        "label": "Desligada",
+        "value": "v2"
+      }
+    ]
+  },
+  {
+    "property": "mod.zpac.edge",
+    "label": "Aba ativa",
+    "type": "dropdown",
+    "defaultValue": "v0",
+    "options": [
+      {
+        "label": "Feixe",
+        "value": "v0"
+      },
+      {
+        "label": "Fio",
+        "value": "v1"
+      },
+      {
+        "label": "Sem faixa",
+        "value": "v2"
+      }
+    ]
+  }
+]

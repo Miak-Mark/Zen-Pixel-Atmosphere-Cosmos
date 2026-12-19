@@ -1,0 +1,14 @@
+{
+  "id": "local-zen-pixel-atmosphere-cosmos",
+  "name": "Zen Pixel Atmosphere Cosmos",
+  "description": "Nebulosa nas barras do Zen e luz na aba ativa.",
+  "author": "Maik • edição local",
+  "version": "0.1.4",
+  "style": "local",
+  "readme": "local",
+  "preferences": "local",
+  "enabled": true,
+  "tags": [],
+  "createdAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

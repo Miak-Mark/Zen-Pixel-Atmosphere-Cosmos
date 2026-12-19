@@ -1,0 +1,27 @@
+﻿ZEN PIXEL ATMOSPHERE COSMOS 0.1.4 • Windows 10 e 11
+Edição local beta. Usa o Windows PowerShell 5.1 e o .NET Framework, sem Python.
+
+1. Extraia o ZIP inteiro. Mantenha Instalar-Cosmos.cmd e a pasta mod juntos.
+2. No Zen, abra about:support. Em Pasta do perfil, clique em Abrir pasta.
+   Copie o endereço da pasta no Explorador de Arquivos e feche o Zen.
+3. Dê dois cliques em Instalar-Cosmos.cmd como usuário normal.
+   Sim instala ou atualiza no mesmo perfil. Escolha Não para desinstalar o Cosmos. Cancelar sai.
+4. Na janela de seleção, cole o endereço na barra de localização e pressione
+   Enter. Selecione prefs.js (pode aparecer como prefs). Clique em Abrir.
+   Esse arquivo identifica o perfil e não é editado.
+5. Confira o caminho e confirme. Reabra o Zen e confira Zen Mods.
+   Se necessário, desligue e ligue o Cosmos no painel e reinicie o Zen.
+   O Zen controla o fundo geral da janela. Ajuste a paleta, as duas barras e a aba ativa.
+
+Guarde esta pasta para desinstalar depois. O instalador registra o Cosmos em
+zen-themes.json e mantém os arquivos em chrome\zen-themes\local-zen-pixel-atmosphere-cosmos.
+Cada operação cria uma pasta zpac-backup-* dentro do perfil. Quando existirem,
+o registro anterior e o mod anterior estarão nela. A remoção afeta apenas
+a instalação pelo painel de mods. Não altera userChrome.css ou userContent.css.
+
+Em caso de erro, anote a mensagem e o local do backup antes de tentar novamente.
+Não desative proteções do Windows para executar o instalador. Se o computador
+for administrado e não permitir scripts, consulte o responsável de TI.
+
+Testado por inspeção do pacote e simulação da lógica de registro em Linux.
+Interface e execução no Windows ainda sem validação nativa.
