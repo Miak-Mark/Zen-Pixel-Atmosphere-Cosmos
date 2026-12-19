@@ -1,39 +1,140 @@
-# Zen Pixel Atmosphere Cosmos
+# 🌌 Zen Pixel Atmosphere Cosmos
 
-Tema local de galáxia para o [Zen Browser](https://zen-browser.app/). A nebulosa aparece nas barras lateral e superior, sem substituir o fundo geral do navegador nem estilizar páginas da web. Compatível em intenção com o Zen Pixel Font Control: o Cosmos não altera a tipografia.
+**Nebula Theme for Zen Browser**
 
-**Versão 0.1.4 beta.** [ZIP para Linux](downloads/v0.1.4/Zen-Pixel-Atmosphere-Cosmos-0.1.4-Linux.zip) · [ZIP para Windows](downloads/v0.1.4/Zen-Pixel-Atmosphere-Cosmos-0.1.4-Windows.zip) · [SHA-256](downloads/v0.1.4/SHA256SUMS.txt). Três paletas (Aurora, Pulsar e Órion), intensidade independente por barra e três opções de destaque da aba ativa. O CSS usa uma textura embutida, sem downloads em tempo de execução.
+*Bring a nebula to your browser bars without changing your pages.*
 
-## Linux
+![Version | 0.1.4](https://img.shields.io/badge/Version-0.1.4-8b92c8) ![Status | Beta](https://img.shields.io/badge/Status-Beta-795bb3) ![Target | Linux and Windows](https://img.shields.io/badge/Target-Linux%20%7C%20Windows-4c9a83)
 
-Baixe o ZIP **Linux** no link acima, extraia tudo e abra o Zen em `about:support`. Copie o caminho da pasta do perfil que contém `prefs.js` e feche o Zen completamente. No terminal, entre na pasta extraída `Cosmos` e execute:
+**English** · [Português (Brasil)](README.pt-BR.md)
 
-```sh
-PERFIL="/caminho/do/perfil"
-python3 manage.py install "$PERFIL"          # simulação, não grava
-python3 manage.py install "$PERFIL" --apply # instala ou atualiza
+---
+
+> **Standalone by Design.** Cosmos does not require Zen Pixel Font Control or modify typography. It is an unofficial local mod, not a marketplace release.
+>
+> **Beta Validation.** The Linux installer was tested with a simulated profile. The Windows package was inspected but not run on Windows. The appearance and settings panel have not been verified in a running Zen instance during this preparation.
+
+## 📖 Contents
+
+[Overview](#overview) · [Features](#features) · [Requirements](#requirements) · [Installation](#installation) · [Customization](#customization) · [Fallback](#fallback) · [Uninstallation](#uninstallation) · [Troubleshooting](#troubleshooting) · [Project Structure](#project-structure) · [Validation](#validation) · [Credits and References](#credits-and-references)
+
+---
+
+## Overview
+
+Cosmos is a local mod for [Zen Browser](https://zen-browser.app/). It places an embedded nebula texture on the sidebar and top bar, while Zen still controls the main window background. It does not style websites, change typography or alter the layout or behavior of compact mode.
+
+## Features
+
+| Control | Options |
+| --- | --- |
+| Palette | Aurora, Pulsar, Órion |
+| Sidebar nebula | Medium, Intense, Soft, Off |
+| Top-bar nebula | Soft, Intense, Off |
+| Active tab | Beam, Thin line, No stripe |
+
+The texture is embedded in the stylesheet. The theme makes no external image requests.
+
+## Requirements
+
+- **Linux:** Zen Browser and Python 3. Run as a normal user, without `sudo`.
+- **Windows 10/11:** Zen Browser, Windows PowerShell 5.1 and .NET Framework. No administrator privileges or policy changes.
+- Access to the active Zen profile and its `prefs.js`.
+
+---
+
+## Installation
+
+### 1. Download and Find Your Profile
+
+[Linux ZIP](downloads/v0.1.4/Zen-Pixel-Atmosphere-Cosmos-0.1.4-Linux.zip) · [Windows ZIP](downloads/v0.1.4/Zen-Pixel-Atmosphere-Cosmos-0.1.4-Windows.zip) · [SHA-256](downloads/v0.1.4/SHA256SUMS.txt)
+
+Extract the entire ZIP. In Zen, open `about:support`, locate **Profile Folder**, and copy the path to the folder containing `prefs.js`. Close all instances of Zen before proceeding.
+
+### 2. Install on Linux
+
+Open a terminal in the extracted `Cosmos` folder, next to `manage.py`. Replace the example profile path with your actual path and run:
+
+```bash
+PROFILE='/absolute/path/to/your/profile'
+
+python3 manage.py install "$PROFILE"
+python3 manage.py install "$PROFILE" --apply
 ```
 
-Use Python 3 como usuário normal, sem `sudo`. Abra o Zen e confira **Zen Mods → Zen Pixel Atmosphere Cosmos**. Em layouts com a barra de endereço integrada à lateral, o fundo superior pode não aparecer.
+The first command is a dry run and writes nothing. The second installs or updates the mod and creates a `zpac-backup-*` backup inside your profile.
 
-### Alternativa no Linux: userChrome.css
+### 3. Install on Windows
 
-Se o mod não carregar pelo painel, ative `toolkit.legacyUserProfileCustomizations.stylesheets` em `about:config`, anote o valor anterior e feche o Zen. Rode `python3 manage.py fallback "$PERFIL" --apply`. Esse modo usa os padrões visuais via um bloco próprio em `chrome/userChrome.css`. Para voltar ao painel, rode o comando de instalação normal novamente.
+Run `Instalar-Cosmos.cmd` as a normal user. Choose **Sim** (Yes) to install or update, select `prefs.js` from the active profile, then check the path and confirm. The file identifies the profile; the installer does not edit it.
 
-### Remover no Linux
+### 4. Enable and Verify
 
-Com o Zen fechado, use `python3 manage.py uninstall "$PERFIL" --apply`. Os backups `zpac-backup-*` continuam no perfil. Caso tenha usado a alternativa de CSS, restaure a preferência anterior se nenhum outro tema depender dela.
+Reopen Zen and find **Zen Pixel Atmosphere Cosmos** under **Zen Mods**. If needed, toggle it off and on to reload the stylesheet.
 
-## Windows 10 e 11
+---
 
-Baixe o ZIP **Windows**, extraia a pasta inteira, localize o perfil em `about:support` e feche o Zen. Abra `Instalar-Cosmos.cmd` como usuário comum. Escolha **Sim** para instalar/atualizar ou **Não** para remover. Selecione o `prefs.js` do perfil e confira o caminho antes de confirmar. O instalador usa Windows PowerShell 5.1 e .NET Framework. Ele não requer administrador nem altera as políticas do Windows.
+## Customization
 
-## Código-fonte e compatibilidade
+Use the dropdowns in **Zen Mods**. The panel labels are in Brazilian Portuguese: **Paleta** (palette), **Nebulosa lateral** (sidebar nebula), **Nebulosa superior** (top-bar nebula), and **Aba ativa** (active tab).
 
-A pasta `mod/` é compartilhada pelos dois instaladores. Para testar pela árvore do repositório, copie `mod/` para dentro de `linux/` ou `windows/` antes de executar o instalador correspondente; os ZIPs já vêm montados.
+## Fallback
 
-O instalador Linux foi validado em perfil simulado: simulação sem escrita, instalação, atualização, fallback, retorno ao painel, remoção, backups e preservação de regras/mods alheios. O pacote Windows foi inspecionado, mas não executado no Windows. A aparência e o painel ainda não foram validados no Zen real durante esta preparação. O tema depende da interface atual do Zen e pode precisar de ajustes após atualizações. Veja a [documentação oficial sobre CSS de perfil](https://docs.zen-browser.app/guides/live-editing).
+On Linux, if the mod does not load, open `about:config`, note the original value of `toolkit.legacyUserProfileCustomizations.stylesheets`, set it to `true` and close Zen. From the same terminal, with the profile path set, run:
 
-## Créditos
+```bash
+python3 manage.py fallback "$PROFILE" --apply
+```
 
-Tema e arte do projeto Cosmos: Miak-Mark. Instalador adaptado de [Zen Pixel Font Control](https://github.com/Miak-Mark/Zen-Pixel-Font-Control). A imagem de nebulosa está embutida no CSS. O aviso original de licença e os créditos de origem estão em [LICENSE.txt](LICENSE.txt). Não é um produto oficial do Zen Browser.
+This disables the local Cosmos entry and adds a managed block to `chrome/userChrome.css` using the default visual settings. Reapply the normal installation to return to the Zen Mods panel.
+
+## Uninstallation
+
+- **Linux:** Close Zen and run `python3 manage.py uninstall "$PROFILE" --apply`. If you used the fallback, restore the original stylesheet preference only if no other custom CSS needs it.
+- **Windows:** Close Zen, run `Instalar-Cosmos.cmd` and choose **Não** (No) to uninstall. Select the same profile and confirm.
+
+Backups remain in the profile. Do not delete the entire `chrome` folder.
+
+---
+
+## Troubleshooting
+
+| Symptom | What to check |
+| --- | --- |
+| The installer cannot find the profile | Use the active profile from `about:support`. |
+| The mod is missing or has no effect | Toggle it if visible, restart Zen, or try the Linux fallback. If another mod paints the same bars, temporarily disable that mod to compare. |
+| The top bar shows no nebula | Check the top-bar control and whether the address bar is integrated into the sidebar. That layout can hide the top background. |
+
+## Project Structure
+
+```text
+.
+├── README.md
+├── README.pt-BR.md
+├── CHANGELOG.md
+├── LICENSE.txt
+├── downloads/v0.1.4/    # Linux/Windows packages and checksums
+├── linux/              # manage.py
+├── windows/            # Instalar-Cosmos.cmd
+└── mod/                # Shared CSS, preferences and metadata
+```
+
+To run an installer from the source tree, copy `mod/` into `linux/` or `windows/` first. The distribution ZIPs already include the folder.
+
+## Validation
+
+| Check | Result |
+| --- | --- |
+| Linux, simulated Zen profile | Dry run, installation, reinstallation, fallback, return to the panel installation mode, removal, backup creation and preservation of unrelated settings were verified. |
+| Windows | Package inspected; native execution not verified. |
+| Published ZIPs | Both archive integrity tests and SHA-256 checks passed. |
+
+Visual behavior, the settings panel and compatibility across Zen versions still need real-browser testing.
+
+## Credits and References
+
+- Cosmos theme and nebula artwork by **Miak-Mark**.
+- Installer adapted from [Zen Pixel Font Control](https://github.com/Miak-Mark/Zen-Pixel-Font-Control).
+- See [LICENSE.txt](LICENSE.txt) for the included license notice and upstream credits. Zen reference: [Live CSS editing](https://docs.zen-browser.app/guides/live-editing).
+
+This project is not affiliated with or endorsed by Zen Browser.
