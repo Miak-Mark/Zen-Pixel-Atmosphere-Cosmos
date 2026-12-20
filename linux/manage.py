@@ -3,6 +3,7 @@
 import argparse, json, os, shutil, tempfile, datetime
 from pathlib import Path
 BASE=Path(__file__).resolve().parent
+if not (BASE/'mod').is_dir() and (BASE.parent/'mod').is_dir(): BASE=BASE.parent  # execução a partir do repositório
 MOD='local-zen-pixel-atmosphere-cosmos'
 CHBEGIN='/* BEGIN ZEN PIXEL ATMOSPHERE COSMOS CHROME */'
 CHEND='/* END ZEN PIXEL ATMOSPHERE COSMOS CHROME */'
@@ -30,6 +31,7 @@ def main():
     a=argparse.ArgumentParser(description=__doc__)
     a.add_argument('action',choices=['install','fallback','uninstall']); a.add_argument('profile',type=Path); a.add_argument('--apply',action='store_true'); x=a.parse_args()
     if os.geteuid()==0: fail('Não execute com sudo/root.')
+    if not all((BASE/'mod'/f).is_file() for f in ('theme.json','preferences.json','chrome.css','readme.md')): fail('Pacote incompleto: extraia o ZIP inteiro e rode o manage.py ao lado da pasta mod.')
     p=x.profile.expanduser().resolve()
     if not (p/'prefs.js').is_file(): fail('Perfil inválido: selecione a pasta do about:support que contém prefs.js.')
     for proc in Path('/proc').glob('[0-9]*/comm'):

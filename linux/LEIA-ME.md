@@ -1,4 +1,4 @@
-# Zen Pixel Atmosphere Cosmos · 0.1.5 beta
+# Zen Pixel Atmosphere Cosmos · 0.1.6 beta
 
 Mod local para o Zen Browser no Linux. O fundo geral da janela fica a cargo do Zen. Para atualizar, use install no mesmo perfil ou fallback se já utilizava esse modo. Use com ou sem o Zen Pixel Font Control. Não altera tipografia, largura, posição, comportamento do modo compacto ou páginas da web. A prévia HTML é uma simulação. A nebulosa no centro da prévia representa um arquivo de imagem aberto, sem substituir a página inicial.
 

@@ -1,4 +1,4 @@
-/* Zen Pixel Atmosphere • Cosmos 0.1.4 */
+/* Zen Pixel Atmosphere • Cosmos 0.1.6 */
 @-moz-document url("chrome://browser/content/browser.xhtml") {
 :root { --zpac-a:#82edff;--zpac-b:#b298ff; }
 @media (-moz-pref("mod.zpac.palette", "v0")) { :root { --zpac-a:#82edff;--zpac-b:#b298ff; } }
